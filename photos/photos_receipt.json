@@ -1,0 +1,54 @@
+{
+ "slug": "kaway-cafe-sacramento",
+ "biz": "Kaway Cafe",
+ "detail_name": "Kaway Cafe",
+ "matched_name": "Kaway Cafe",
+ "matched_addr": "726 Merchant St, Sacramento, CA 95814",
+ "fid": "0x809ad1dd1afbbc69:0x1fdf9f8d9c3917b7",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-27T16:15:28-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJ_7QN0TiXBURiacmiUTOn9ENiEaoWRh5fv3XrPllu1eqrWMbzka4yQMfznRrJvJhO9oK-u8I3SE35wraqigj2rXdXT9uepHP3VYb-abg6f313uXJxSbf89Kx2m5R-Crk9haoGOV2fuS5l=w900-h675-p-k-no",
+   "bytes": 137187,
+   "w": 900,
+   "h": 675,
+   "sha256": "79327af95914586d"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtxdmDq-2da2Xpoj24_R0QZ4z4Q7cWtTQxoVtI5SnhgwQhcR7vDgfH_tQf4CpuBTweEFlBFZ4v7-QCWN96RRFX4_Awrt_Kf-wTjg5xlED7tbjVFw11tINuSXWHMqnqPg95V9V7fClEGQoG=w900-h675-p-k-no",
+   "bytes": 55837,
+   "w": 900,
+   "h": 675,
+   "sha256": "0ead0296a8d70c13"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJ4TZP7RA8im-7jmXuhWR-fous810-DTaP0jz1plizYzg9QIvDjq-GwuyvcIXqUpTs2FiFeNGvB0S2elZo1RIB2h1a2sfISQtfO1NHp9qlPEtd1rp-nn55pd7wwzwesMQojuMKOqVh7tc=w900-h675-p-k-no",
+   "bytes": 82670,
+   "w": 900,
+   "h": 675,
+   "sha256": "4aaba92b53a2afd4"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPVoyTT_hxXmlKn7ZhcxSb3veafYpMbeIQQpc131pNeOhmjJDWwf6p8DM36lQDw9PlcQervqhXQa3k51erEKwI3-WeBQbyypx90XRt-eurusdpZV9QooEkXLFcyEzgxOC5CrKeLTmZqfA=w900-h675-p-k-no",
+   "bytes": 106507,
+   "w": 900,
+   "h": 675,
+   "sha256": "e3b4ae023edcf9cc"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpRXRU9N3-kH2d_azpEKYhdDtyeFlCqFRVhdWpmeHFhdB9Wnuis3XmYA8MgtVs8XLyIiYnsMoszaclhgNhTdKxxwAAiI1C2fD0rpHLUVqAixIHD2u91gGITWB0dMcMghgxcls9jSebi0w=w900-h675-p-k-no",
+   "bytes": 143715,
+   "w": 900,
+   "h": 675,
+   "sha256": "641b56b390625c75"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
