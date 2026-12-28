@@ -1,0 +1,123 @@
+/* Kaway Cafe — Sacramento CA. Filipino matcha & coffee. Hand-rolled, no frameworks.
+   Palette: ube purple / pandan green / cream / turon gold. Wave motif = kaway ("to wave", Tagalog). */
+:root{
+  --ink:#2a1f3d; --ube:#5b3a82; --ube-deep:#3f2760; --pandan:#2f6b4f; --pandan-deep:#245239;
+  --cream:#f8f3e7; --card:#fffdf7; --gold:#c98a3d; --gold-soft:#e9d9bd; --line:#e4dcc8; --mut:#6d6250;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.01em}
+a{color:var(--ube)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* top bar */
+.topbar{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;gap:14px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.brand b{color:var(--ube)}
+.brand .mark{display:inline-block;vertical-align:-3px;margin-right:7px}
+.topnav{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.topnav a{color:var(--ink);text-decoration:none;font-size:.95rem;border-bottom:2px solid transparent;padding-bottom:2px}
+.topnav a:hover{border-bottom-color:var(--gold)}
+.topnav a.cta{background:var(--pandan);color:#fff;padding:7px 14px;border-radius:999px;border-bottom:none}
+.topnav a.cta:hover{background:var(--pandan-deep)}
+
+/* wave divider */
+.wave{display:block;width:100%;height:26px;color:var(--ube);opacity:.85}
+.wave.gold{color:var(--gold)}
+.wave.pandan{color:var(--pandan)}
+
+/* hero */
+.hero{padding:64px 0 40px;text-align:center;position:relative}
+.hero .kicker{color:var(--pandan);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(2.4rem,6vw,3.6rem);margin:10px 0 6px;color:var(--ube-deep)}
+.hero .sub{font-size:1.15rem;color:var(--mut);max-width:640px;margin:0 auto}
+.hero .pron{font-size:.95rem;color:var(--mut);margin-top:10px;font-style:italic}
+.statuspill{display:inline-block;margin-top:22px;background:var(--gold-soft);color:#6b4a17;border:1px solid #d9c49a;
+  padding:8px 16px;border-radius:999px;font-size:.92rem}
+.statuspill b{color:#54390e}
+
+/* sections */
+section.band{padding:52px 0}
+section.band.alt{background:#f2ecdc}
+section.band.deep{background:var(--ube-deep);color:#f3edfa}
+section.band.deep h2{color:#fff}
+section.band.pand{background:var(--pandan);color:#f0f7f2}
+section.band.pand h2{color:#fff}
+h2.sec{font-size:1.9rem;margin-bottom:8px;color:var(--ube-deep)}
+h2.sec.center{text-align:center}
+.lede{color:var(--mut);max-width:720px;margin-bottom:26px}
+.lede.center{margin-left:auto;margin-right:auto;text-align:center}
+section.band.deep .lede{color:#d9cdec}
+section.band.pand .lede{color:#d7e8dd}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:1.12rem;margin-bottom:6px;color:var(--ink)}
+.card p{font-size:.95rem;color:var(--mut)}
+.card .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--pandan);margin-bottom:8px}
+.card .tag.ube{color:var(--ube)} .card .tag.gold{color:var(--gold)}
+.card a{color:inherit;text-decoration:none}
+.card a:hover h3{color:var(--ube)}
+
+/* quote */
+blockquote{border-left:4px solid var(--gold);padding:6px 0 6px 18px;margin:18px 0;font-family:Georgia,serif;
+  font-size:1.12rem;color:var(--ink);font-style:italic}
+blockquote footer{font-size:.85rem;color:var(--mut);font-style:normal;margin-top:8px}
+
+/* hours strip */
+.hours-strip{background:var(--pandan-deep);color:#eef6f0;padding:26px 0}
+.hours-strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hours-strip h2{font-size:1.3rem;color:#fff}
+.hours-strip p{font-size:.95rem;color:#cfe3d6}
+.hours-strip .note{font-size:.8rem;color:#a9c6b4;max-width:560px}
+
+/* map */
+.mapframe{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.mapframe iframe{display:block;width:100%;height:380px;border:0}
+
+/* lists */
+.drinklist{list-style:none;display:grid;gap:12px;max-width:760px}
+.drinklist li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.drinklist b{color:var(--ube-deep)}
+.drinklist .src{display:block;font-size:.8rem;color:var(--mut);margin-top:4px}
+
+/* forms */
+form.contact{max-width:560px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:14px}
+form.contact label{font-weight:600;font-size:.92rem}
+form.contact input,form.contact textarea{width:100%;padding:10px 12px;border:1px solid #cfc6ae;border-radius:8px;
+  font:inherit;background:#fff;color:var(--ink)}
+form.contact textarea{min-height:130px;resize:vertical}
+form.contact button{background:var(--ube);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;
+  font-weight:700;cursor:pointer;justify-self:start}
+form.contact button:hover{background:var(--ube-deep)}
+
+/* footer */
+.footline{background:var(--ink);color:#cfc7dd;padding:34px 0;font-size:.92rem}
+.footline .fname{font-family:Georgia,serif;font-size:1.15rem;color:#fff;font-weight:700;margin-bottom:6px}
+.footline a{color:#b9a8d6}
+.footline .fine{margin-top:10px;font-size:.82rem;color:#9a8fb0}
+
+/* tables / misc */
+.factlist{list-style:none;display:grid;gap:10px;max-width:720px}
+.factlist li{padding-left:22px;position:relative}
+.factlist li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.center{text-align:center}
+.mut{color:var(--mut)}
+.small{font-size:.85rem}
+a.plain{color:var(--pandan);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold-soft)}
+a.plain:hover{border-bottom-color:var(--gold)}
+
+@media(max-width:700px){
+  body{font-size:16px}
+  .hero{padding:44px 0 30px}
+  .topnav{gap:12px;font-size:.9rem}
+  .hours-strip .wrap{justify-content:center;text-align:center}
+}
+blockquote .qattr{font-size:.85rem;color:var(--mut);font-style:normal;margin-top:8px}

@@ -1,0 +1,7 @@
+{
+  "name": "kaway-cafe-sacramento-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kaway Cafe — 726 Merchant St, Sacramento CA. Filipino matcha & coffee cafe. Static server + Brevo contact relay (template-v2).",
+  "engines": { "node": ">=20" }
+}
